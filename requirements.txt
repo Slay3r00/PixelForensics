@@ -1,0 +1,8 @@
+imagehash==4.3.2
+numpy==2.4.0
+pillow==12.0.0
+scikit-image==0.26.0
+transformers==4.57.3
+torch==2.9.1
+ExifRead==3.5.1
+piexif==1.1.3

@@ -1,0 +1,5 @@
+import sys
+from image_forensics.utils.cli import main
+
+if __name__ == "__main__":
+    main()
