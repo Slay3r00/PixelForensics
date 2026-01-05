@@ -145,3 +145,15 @@ test_db_verify/
 *.png
 !test-images/*.jpg
 !test-images/*.png
+
+# Node.js / Next.js / Electron
+gui/node_modules/
+gui/.next/
+gui/out/
+gui/.electron/
+gui/dist/
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

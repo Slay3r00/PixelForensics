@@ -58,6 +58,23 @@ python main.py -i source.jpg -c suspect.png
 python main.py -i assets/original.jpg -c assets/modified.jpg --enable-ai --show-diff
 ```
 
+## GUI Mode (Desktop App)
+
+A full-featured desktop GUI is available via Electron:
+
+```bash
+cd gui
+npm install
+npm run dev
+```
+
+This launches:
+- Next.js frontend (port 3000)
+- FastAPI backend (port 8000)
+- Electron desktop window
+
+See [gui/README.md](gui/README.md) for detailed GUI documentation.
+
 ## Architecture
 
 - **`image_forensics/`**: Core package.
@@ -66,6 +83,7 @@ python main.py -i assets/original.jpg -c assets/modified.jpg --enable-ai --show-
         - **`database.py`**: SQLite storage for cases, images, and analysis results.
     - **`layers/`**: modular logic for Hashing, AI, Visual, and Metadata.
 - **`main.py`**: CLI entry point.
+- **`gui/`**: Electron + Next.js desktop application.
 - **`data/forensics.db`**: Local database auto-created to store analysis history.
 
 ## Development
